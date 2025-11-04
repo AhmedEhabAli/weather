@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #1e202b;
+}
+
+.brand-text {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.tagline {
+  font-size: 10px;
+  color: #9c9c9c;
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: white;
+  margin: 0 10px;
+  padding: 0 20px;
+  border: 2px solid transparent;
+  border-radius: 40px;
+  transition: all 0.5s;
+}
+
+.navbar-nav .nav-item .nav-link.active,
+.navbar-nav .nav-item .nav-link:hover {
+  color: #009ad8;
+  border: 2px solid #009ad8;
+}
+
+.navbar-toggler {
+  border: 2px solid transparent;
+  border-radius: 40%;
+
+  transition: all 0.5s;
+}
+.fa-solid {
+  color: white;
+  padding: 10px 5px;
+  transition: all 0.5s;
+}
+
+.navbar-toggler:hover .fa-solid {
+  color: #009ad8;
+}
+
+.navbar-toggler:hover {
+  border: 2px solid #009ad8;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+@media (max-width: 991px) {
+  .navbar .container {
+    max-width: 95%;
+  }
+
+  .navbar .navbar-collapse .nav-item .nav-link {
+    padding: 15px 0;
+    border: none;
+    border-radius: 0;
+    margin: 0;
+  }
+
+  .navbar-collapse {
+    background-color: #262936;
+    border-radius: 15px;
+    text-align: center;
+    padding: 15px 0;
+  }
+
+  .navbar-nav .nav-item:not(:last-child) .nav-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+header {
+  background-color: #1e202b;
+  background-image: url(../img/imgi_7_banner.png);
+  background-repeat: no-repeat;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.card {
+  color: white;
+  background-color: #323544;
+  min-height: 400px;
+  width: 100%;
+  border-radius: 0;
+}
+
+.card.custom {
+  background-color: #262936;
+}
+
+.card-header.custom {
+  background-color: #222530;
+}
+
+.card-header {
+  background-color: #2d303d;
+  font-size: 15px;
+  color: #bfc1c8;
+}
+
+.card-title {
+  font-size: 18px;
+  color: #bfc1c8;
+}
+
+.card-text.custom {
+  font-size: 80px;
+  font-weight: 700;
+}
+
+.card-body {
+  padding: 30px 20px;
+}
+
+.card-text {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 700;
+}
+
+footer {
+  background-color: #262936;
+  padding: 50px 0;
+}
+
+input {
+  caret-color: white;
+}
+
+.input-tex {
+  background-color: #1e202b;
+  padding: 15px 20px;
+  border-radius: 40px;
+  color: white;
+}
+
+.input-tex:focus {
+  box-shadow: none;
+  background-color: #1e202b;
+  color: white;
+}
+
+.input-sub {
+  background-color: #009ad8;
+  color: white;
+  top: 5px;
+  bottom: 5px;
+  right: 5px;
+  padding: 0px 30px;
+  cursor: pointer;
+  border-radius: 40px;
+}
+
+.social i {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1e202b;
+  color: #009ad8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all 0.5s;
+}
+
+.social i:hover {
+  background-color: #009ad8;
+  color: white;
+}
